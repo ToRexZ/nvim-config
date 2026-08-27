@@ -16,7 +16,7 @@ return {
 
     { "<leader>du", function() require("dapui").toggle() end, desc = "DAP UI toggle" },
     { "<leader>ds", function() require("dap").run_last() end, desc = "Start / run last" },
-    { "<leader>dq", function() require("dap").terminate() end, desc = "Terminate" },
+    { "<leader>dq", function() require("config.remote-dap").stop_session() end, desc = "Stop session" },
     { "<leader>dr", function() require("config.remote-dap").start_remote_robot_debug() end, desc = "DAP remote robot debug" },
     { "<leader>dR", function() require("config.remote-dap").restart_last_remote_robot_debug() end, desc = "Restart remote debug" },
     { "<leader>dt", function() require("dap").terminate() vim.defer_fn(function() require("config.remote-dap").build_package() end, 300) end, desc = "Build package" },
@@ -31,6 +31,7 @@ return {
     { "<leader>dC", function() require("dap").run_to_cursor() end, desc = "Run to cursor" },
     { "<leader>di", function() require("dap").repl.open() end, desc = "Open DAP REPL" },
     { "<leader>dx", function() require("dap").close() end, desc = "Close session" },
+    { "<leader>dS", function() require("config.remote-dap").select_session() end, desc = "Select session" },
 
     -- Widgets
     { "<leader>dw", function() local widgets = require("dap.ui.widgets") widgets.hover() end, desc = "DAP hover widget" },

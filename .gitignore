@@ -1,6 +1,5 @@
 tt.*
 .tests
-.build-state
 doc/tags
 debug
 .repro

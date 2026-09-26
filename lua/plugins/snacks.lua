@@ -9,7 +9,6 @@ return {
 
       opts.picker.sources.projects.dirs = {
         "/workspace",
-        "/workspace/monorepo",
         "~/dev",
       }
       opts.picker.sources.projects.patterns = { ".git" }
